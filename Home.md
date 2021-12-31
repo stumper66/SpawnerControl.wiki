@@ -4,6 +4,13 @@
 * Allows you to spawn mobs from spawners under any conditions
 * Uses vanilla mob spawners, does not modify them (except for optional naming)
 
+## What are some things that can be configured?
+* world names which will allow Spawner Control
+* entity type names
+* any mob spawner variables that can be configured on a vanilla mob spawner (see https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/CreatureSpawner.html)
+* restrict spawners by world guard region or by spawner name (you can apply custom names)
+* set custom slime size, where applicable
+
 ## How does SpawnerControl Work?
 First, any existing mob spawners are discovered in the world.  This is done when a chunk is loaded into memory and when a player places a mob spawner.
 SpawnerControl tracks the locations of these spawners.
