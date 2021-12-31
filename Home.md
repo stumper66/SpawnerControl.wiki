@@ -23,7 +23,7 @@ SpawnerControl has been designed with performance in mind.  When possible everyt
 Discovered spawners are cached when the chunk is loaded.  When the chunk is eventually unloaded then loaded again, it doesn't need to be enumerated again since the spawners in that chunk were previously cached.
 When a chunk with active spawners is unloaded, SpawnerControl deactivates them.
 
-## Feature requests questions and support
+## Feature requests, questions and support
 For feature requests, you can either open a GitHub issue or you can go to Discord.
 Support and questions are best answered in the Discord as well.  Optionally you can email buffalo246@outlook.com
 
